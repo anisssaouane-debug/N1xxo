@@ -1,2 +1,2 @@
 # N1xxo
-No things
+I want to sell the systems to companies
